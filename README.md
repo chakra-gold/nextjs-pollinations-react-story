@@ -4,6 +4,17 @@ This project demonstrates how to create dynamic storytelling experiences using [
 
 ### Online [demo](https://storytelling.karma.yt/)
 
+## Recap (2024)
+
+The whole history is from 16/09/2024: the first commit brought the Next.js 14 app, where a short prompt becomes a
+six-line story (via `usePollinationsChat`) illustrated line by line with `PollinationsImage`; the same day added the
+README preview and a fix to the GitHub link. **Status:** inactive, no commits since 16/09/2024. History in
+[CHANGELOG.md](CHANGELOG.md).
+
+## Stack
+
+Next.js 14 (App Router) · React 18 · TypeScript · Tailwind CSS 3 · [`@pollinations/react`](https://www.npmjs.com/package/@pollinations/react) · `react-icons`.
+
 ## 🚀 Getting Started
 
 ![Example](https://storytelling.karma.yt/preview-2024-09-16-15-09-21.png)
@@ -13,8 +24,8 @@ Follow these steps to set up and run the project:
 1. **Clone the repository**:
 
     ```bash
-    git clone https://github.com/diogo-karma/nextjs-pollinations-react-story
-    cd pollinations-storytelling
+    git clone https://github.com/chakra-gold/nextjs-pollinations-react-story
+    cd nextjs-pollinations-react-story
     ```
 
 2. **Install dependencies**:
